@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Alfred KS (Dassault369) 👋
+**B.Tech CSE Student | Defence Tech Enthusiast | Aspiring IAF Pilot**
 
-<!--
-**Dassault369/Dassault369** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🏹 **Currently Working on:** [Project BRAHMASTRA](https://github.com/Dassault369/Project-Brahmastra-M40) - Autonomous Missile Trajectory Simulation.
+- 🚀 **Interests:** Missile Guidance Logic, Military Aviation, & Stealth Technology.
+- 💻 **Tech Stack:** Python, C, HTML/CSS.
+- 🏆 **Achievements:** Presented **NaviGo** at Christovate 2026, **SustainOPS** Hackathon participant.
 
-Here are some ideas to get you started:
+### 🛠 Tools & Technologies
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+"Driven by a passion to serve the Indian Armed Forces and contribute to Atmanirbhar Bharat."
